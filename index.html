@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#14251e"><meta name="description" content="A little Christmas and New Year surprise, made with love.">
+<title>From April to Forever ♡</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Great+Vibes&family=Montserrat:wght@300;400;500;600&display=swap');
+:root{--green:#14251e;--green2:#203b30;--gold:#d9b879;--cream:#fff7e9;--pink:#e9b6b9;--ink:#392923}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--green);color:var(--cream);font-family:Montserrat, sans-serif;overflow-x:hidden}button{font:inherit}.stars,.snow,.hearts{position:fixed;inset:0;pointer-events:none;z-index:5;overflow:hidden}.stars:before,.stars:after{content:"✦   ·      ✧       ·    ✦      ·       ✧";position:absolute;inset:8% 0 auto;color:#f9e6b5;opacity:.55;letter-spacing:2.2rem;font-size:13px;animation:twinkle 4s infinite alternate}.stars:after{top:45%;left:12%;font-size:9px;opacity:.35;animation-delay:1s}@keyframes twinkle{to{opacity:.12;transform:translateY(8px)}}
+.snowflake{position:absolute;top:-20px;color:#fff8e9;opacity:.75;animation:fall linear infinite;text-shadow:0 0 8px white}@keyframes fall{to{transform:translate3d(var(--drift),110vh,0) rotate(360deg)}}
+.screen{min-height:100svh;display:flex;align-items:center;justify-content:center;padding:28px 18px;position:relative}.intro{background:radial-gradient(ellipse at 50% 20%,#315343 0%,#1c352b 38%,#101e19 100%);text-align:center;isolation:isolate}.intro:before{content:"";position:absolute;inset:14px;border:1px solid #d9b87966;pointer-events:none}.eyebrow{letter-spacing:.28em;text-transform:uppercase;color:var(--gold);font-size:10px}.intro h1{font:clamp(45px,10vw,78px)/.98 'Great Vibes',cursive;font-weight:400;margin:22px 0 12px;color:#fff1d5;text-shadow:0 4px 24px #0005}.intro .sub{font:italic 19px 'Cormorant Garamond',serif;color:#f0d9c8;margin:0 auto 35px;max-width:300px}.envelope-wrap{width:220px;height:160px;margin:0 auto 30px;position:relative;cursor:pointer;filter:drop-shadow(0 18px 22px #0006);animation:float 3s ease-in-out infinite}@keyframes float{50%{transform:translateY(-9px)}}.envelope{position:absolute;inset:28px 0 0;background:#d9bca0;border-radius:5px;overflow:visible}.envelope:before{content:"";position:absolute;inset:0;background:linear-gradient(145deg,transparent 49%,#b99478 50%) left/50% 100% no-repeat,linear-gradient(215deg,transparent 49%,#c8a58a 50%) right/50% 100% no-repeat}.flap{position:absolute;left:0;right:0;top:0;height:105px;background:#f0d9bf;clip-path:polygon(0 0,100% 0,50% 100%);transform-origin:top;transition:transform .8s;z-index:2}.seal{position:absolute;z-index:3;left:50%;top:70px;transform:translateX(-50%);width:38px;height:38px;border-radius:50%;background:#9d454b;color:#ffe7d0;display:grid;place-items:center;font:24px 'Great Vibes';box-shadow:0 2px 6px #63413b}.envelope.open .flap{transform:rotateX(180deg)}.open-label{color:#f5dfbd;font-size:11px;letter-spacing:.18em;text-transform:uppercase}.btn{border:1px solid var(--gold);background:transparent;color:var(--cream);padding:13px 24px;border-radius:30px;letter-spacing:.12em;text-transform:uppercase;font-size:10px;cursor:pointer;transition:.25s}.btn:hover{background:var(--gold);color:#1c2a22;transform:translateY(-2px)}
+.content{background:linear-gradient(180deg,#f8ead7,#fff8ef);color:var(--ink);padding:70px 18px 55px}.paper{max-width:720px;width:100%;margin:auto;position:relative}.section-kicker{text-align:center;color:#a47a4b;text-transform:uppercase;letter-spacing:.25em;font-size:10px}.script{text-align:center;font:clamp(43px,9vw,67px)/1.1 'Great Vibes',cursive;color:#8c4247;margin:12px 0 8px}.introline{text-align:center;font:italic 19px 'Cormorant Garamond',serif;color:#7c5b4d;margin:0 auto 34px}.photo-grid{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin:0 auto 40px;max-width:620px}.photo-card{background:#fff;padding:8px 8px 24px;box-shadow:0 10px 28px #5b3b251c;transform:rotate(-2deg);transition:.4s}.photo-card:nth-child(2){transform:rotate(2deg);margin-top:25px}.photo-card:hover{transform:rotate(0) translateY(-5px)}.photo-card img{display:block;width:100%;aspect-ratio:4/5;object-fit:cover}.photo-card p{text-align:center;font:italic 17px 'Cormorant Garamond',serif;margin:9px 0 0;color:#81564c}.timeline{max-width:540px;margin:0 auto 45px;position:relative}.timeline:before{content:"";position:absolute;left:22px;top:8px;bottom:8px;width:1px;background:#c7a777}.moment{display:grid;grid-template-columns:45px 1fr;gap:13px;margin:22px 0;position:relative;opacity:0;transform:translateY(18px);transition:.7s}.moment.show{opacity:1;transform:none}.dot{width:13px;height:13px;border-radius:50%;background:#a64d54;border:3px solid #f8ead7;box-shadow:0 0 0 1px #a64d54;margin:4px 0 0 16px;z-index:1}.moment h3{font:600 22px 'Cormorant Garamond',serif;color:#87464b;margin:0}.moment p{font:17px/1.5 'Cormorant Garamond',serif;margin:3px 0;color:#634e43}.letter{background:#fffaf2;border:1px solid #dfc8a7;border-radius:4px;padding:26px 22px;box-shadow:0 14px 35px #63452a12;max-width:620px;margin:0 auto;position:relative}.letter:before{content:"♡";position:absolute;top:-20px;left:calc(50% - 18px);background:#f8ead7;padding:0 8px;color:#a34e56;font-size:26px}.letter h2{text-align:center;font:38px 'Great Vibes',cursive;color:#974b51;margin:0 0 14px}.letter p{font:18px/1.7 'Cormorant Garamond',serif;margin:0 0 13px}.signature{font:35px 'Great Vibes',cursive;color:#974b51;text-align:right;margin-top:15px}.finale{min-height:80svh;text-align:center;background:radial-gradient(ellipse at center,#315343,#12231c 72%);padding:70px 20px;display:flex;flex-direction:column;align-items:center;justify-content:center;position:relative;overflow:hidden}.finale h2{font:clamp(48px,11vw,76px)/1.1 'Great Vibes',cursive;color:#f9e5c4;margin:10px 0}.finale p{font:italic 21px 'Cormorant Garamond',serif;max-width:440px;line-height:1.5;color:#f2dfce}.year{font:clamp(65px,17vw,110px) 'Cormorant Garamond',serif;color:var(--gold);letter-spacing:.08em;margin:10px 0}.heart-btn{border:0;background:none;color:#edb5b9;font-size:34px;cursor:pointer;animation:pulse 1.5s infinite}@keyframes pulse{50%{transform:scale(1.25)}}.hidden{display:none}.reveal{animation:reveal 1s both}@keyframes reveal{from{opacity:0;transform:translateY(22px)}to{opacity:1;transform:none}}.spark{position:fixed;pointer-events:none;z-index:10;font-size:18px;animation:burst 1.2s ease-out forwards}@keyframes burst{to{transform:translate(var(--x),var(--y)) scale(.1) rotate(180deg);opacity:0}}
+footer{text-align:center;padding:24px;color:#d6c0a3;background:#12231c;font:italic 15px 'Cormorant Garamond',serif}
+@media(max-width:420px){.photo-grid{gap:9px}.photo-card{padding:6px 6px 18px}.photo-card p{font-size:15px}.letter{padding:24px 18px}.letter p{font-size:17px}.content{padding-left:14px;padding-right:14px}}
+@media(prefers-reduced-motion:reduce){*,*:before,*:after{animation-duration:.01ms!important;transition-duration:.01ms!important;scroll-behavior:auto!important}}
+</style></head>
+<body>
+<div class="stars"></div><div class="snow" id="snow"></div>
+<section class="screen intro" id="home">
+ <div>
+  <div class="eyebrow">A little Christmas surprise · 2026</div>
+  <h1>To my favourite<br>person</h1>
+  <p class="sub">A story of two hearts, a little distance, and a forever waiting for us.</p>
+  <div class="envelope-wrap" id="envelope" role="button" tabindex="0" aria-label="Open your love letter">
+   <div class="envelope"><div class="flap"></div><div class="seal">♡</div></div>
+  </div>
+  <div class="open-label">Tap the envelope to open your letter</div>
+  <p style="margin-top:26px"><button class="btn" id="openBtn">Open my surprise&nbsp; ♡</button></p>
+ </div>
+</section>
+<main id="memories" class="content hidden">
+ <div class="paper reveal">
+  <div class="section-kicker">Christmas · New Year · Us</div>
+  <h2 class="script">Merry Christmas & Happy New Year</h2>
+  <p class="introline">Our first festive season as an engaged couple — even with miles between us.</p>
+  <div class="photo-grid">
+   <figure class="photo-card"><img src="assets/our-illustrated-memory.webp" alt="A joyful illustrated memory of us together"><p>My favourite kind of happy ♡</p></figure>
+   <figure class="photo-card"><img src="assets/our-september-memory.webp" alt="A tender moment together in September"><p>The days I keep close ♡</p></figure>
+  </div>
+  <div class="section-kicker">Every mile brought us here</div>
+  <h2 class="script" style="font-size:49px;margin-bottom:22px">Our little timeline</h2>
+  <div class="timeline">
+   <div class="moment"><div class="dot"></div><div><h3>April · The beginning</h3><p>We finally met, and a beautiful new chapter began. I didn't know then how precious that day would become.</p></div></div>
+   <div class="moment"><div class="dot"></div><div><h3>The miles between us</h3><p>Calls, video calls, little updates and countless moments of missing you. Distance was hard, but you were always worth it.</p></div></div>
+   <div class="moment"><div class="dot"></div><div><h3>September · My favourite days</h3><p>Our engagement, and those precious days together. I still replay them in my heart. They are memories I will cherish forever.</p></div></div>
+   <div class="moment"><div class="dot"></div><div><h3>December · Our first Christmas</h3><p>Far apart again, but celebrating our first Christmas and New Year as fiancés. Loving you across every mile.</p></div></div>
+   <div class="moment"><div class="dot"></div><div><h3>2027 · Our forever</h3><p>The year we close the distance, begin our married life and turn all our little dreams into everyday moments.</p></div></div>
+  </div>
+  <article class="letter">
+   <h2>A letter from my heart</h2>
+   <p>My love,</p>
+   <p>This year gave me one of the most beautiful gifts — <em>you</em>. From meeting you in April to getting engaged in September, every moment with you has found a special place in my heart.</p>
+   <p>After you went abroad, we had to return to calls and video calls. Some days the distance felt so painful. Saying goodbye after our time together was never easy, and I missed you more than words could ever explain.</p>
+   <p>But whenever I feel lonely, I go back to those September memories. I hold on to them, smile at them, and remind myself that this distance is only a chapter — not our whole story.</p>
+   <p>Here's to our first Christmas and New Year as an engaged couple. I wish I could be beside you, hold your hand and welcome every little celebration together. Until then, please remember that a part of my heart is always with you.</p>
+   <p>And my favourite thought? <strong>2027.</strong> Our year. The year we won't have to count the days until the next goodbye. The year we build our home, get married and wake up beside each other. No more long distance — just us, choosing each other every day.</p>
+   <p>I love you. I miss you. And I cannot wait for our forever.</p>
+   <div class="signature">Yours, always ♡</div>
+  </article>
+ </div>
+</main>
+<section class="finale hidden" id="forever">
+ <div class="eyebrow">One last little promise</div>
+ <h2>From miles apart<br>to side by side</h2>
+ <div class="year">2027</div>
+ <p>Our next Christmas, our next New Year, and all the ordinary beautiful days after that — together.</p>
+ <p style="color:#e8c38c">No more counting miles. Just making memories.</p>
+ <button class="heart-btn" id="heart" aria-label="Send a shower of hearts">♥</button>
+ <div class="eyebrow" style="margin-top:14px">Merry Christmas & Happy New Year, my future husband.</div>
+ <p style="font:30px 'Great Vibes',cursive;color:#f2d9c6">I choose you. Always.</p>
+ <button class="btn" id="backTop">Read our story again</button>
+</section>
+<footer id="foot" class="hidden">Made with all my love, across every mile. ♡</footer>
+<script>
+const snow=document.getElementById('snow');for(let i=0;i<34;i++){const f=document.createElement('span');f.className='snowflake';f.textContent=['❄','✧','·'][i%3];f.style.left=Math.random()*100+'%';f.style.animationDuration=(8+Math.random()*13)+'s';f.style.animationDelay=(-Math.random()*18)+'s';f.style.fontSize=(8+Math.random()*12)+'px';f.style.setProperty('--drift',(Math.random()*100-50)+'px');snow.appendChild(f)}
+const envelope=document.getElementById('envelope');function openLetter(){envelope.classList.add('open');setTimeout(()=>{document.getElementById('memories').classList.remove('hidden');document.getElementById('forever').classList.remove('hidden');document.getElementById('foot').classList.remove('hidden');document.getElementById('memories').scrollIntoView({behavior:'smooth'});observeMoments()},650)}
+document.getElementById('openBtn').addEventListener('click',openLetter);envelope.addEventListener('click',openLetter);envelope.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();openLetter()}});
+function observeMoments(){const els=document.querySelectorAll('.moment');if(!('IntersectionObserver'in window)){els.forEach(x=>x.classList.add('show'));return}const io=new IntersectionObserver(entries=>entries.forEach(e=>{if(e.isIntersecting){e.target.classList.add('show');io.unobserve(e.target)}}),{threshold:.15});els.forEach(x=>io.observe(x))}
+function burst(){const btn=document.getElementById('heart'),r=btn.getBoundingClientRect();for(let i=0;i<28;i++){const s=document.createElement('span');s.className='spark';s.textContent=['♥','♡','✦','✨'][i%4];s.style.left=(r.left+r.width/2)+'px';s.style.top=(r.top+r.height/2)+'px';s.style.setProperty('--x',(Math.random()*300-150)+'px');s.style.setProperty('--y',(Math.random()*-260-30)+'px');document.body.appendChild(s);setTimeout(()=>s.remove(),1300)}}
+document.getElementById('heart').addEventListener('click',burst);document.getElementById('backTop').addEventListener('click',()=>document.getElementById('home').scrollIntoView({behavior:'smooth'}));
+</script></body></html>
